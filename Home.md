@@ -1,1 +1,1 @@
-#Ova stranica treba da izgleda kao naslovna stranica semianrskog rada.
+# Ova stranica treba da izgleda kao naslovna stranica semianrskog rada.
