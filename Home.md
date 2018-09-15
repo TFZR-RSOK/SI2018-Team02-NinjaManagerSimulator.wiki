@@ -1,1 +1,1 @@
-Welcome to the SI2018-Team02-NinjaManagerSimulator wiki!
+#Ova stranica treba da izgleda kao naslovna stranica semianrskog rada.
