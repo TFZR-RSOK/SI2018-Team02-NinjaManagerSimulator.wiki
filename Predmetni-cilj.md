@@ -10,7 +10,7 @@ Osposobljenost za samostalni ili timski razvoj softvera otvorenog koda i sticanj
 Predmet obrađuje različite oblasti koje su vezane za softver otvorenog koda. Sagledavanje načina kreiranja softvera otvorenog koda, analiza uspešnih primera iz prakse u okviru razvoja ovakvih softverskih sistema. Sticanje prektičnog iskustva u korišćenju različitih alata za razvoj softvera. Analiza programskog koda najuspešnijih softverskih projekata i praktično učenje iz napisanog koda. 
 
 ## Praktična nastava
-Kreiranje softvera otvorenog koda kroz programske jezika Java ili C# uz mandatornu upotrebu GitHub-a, Docker-a i drugih alata.
+Kreiranje softvera otvorenog koda kroz programske jezika Java ili C# uz mandatornu upotrebu GitHub-a i drugih alata.
 
 
 
